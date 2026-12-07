@@ -93,4 +93,4 @@ The dashboard was built in Power BI on top of this database. Screenshots of ever
 
 ## Author
 
-[MILOUD MOUSTAGE] | [linkedin.com/in/miloud-moustage] | [github.com/miloudmoustag]
+[MILOUD MOUSTAGE] | [https://www.linkedin.com/in/miloud-moustage/] | [github.com/miloudmoustag]
